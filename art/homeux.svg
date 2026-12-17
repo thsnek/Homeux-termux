@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 244" width="1080" height="244" role="img" aria-label="Homeux — Android home shell">
+ <defs>
+  <linearGradient id="bg"><stop stop-color="#08161d"/><stop offset="1" stop-color="#103237"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.25" fill="#77fbc4" opacity=".24"/></pattern>
+ </defs>
+ <rect width="1080" height="244" rx="22" fill="url(#bg)"/>
+ <rect x="624" width="444" height="244" fill="url(#grid)"/>
+ <g font-family="monospace" fill="#76f7bc">
+  <text x="60" y="71" font-size="19" letter-spacing="4">ANDROID / HOME SHELL</text>
+  <text x="53" y="174" font-size="98" font-weight="bold" letter-spacing="-5" fill="#f3fff9">Homeux</text>
+  <path d="M417 169h50" stroke="#76f7bc" stroke-width="10"/>
+ </g>
+ <g fill="#102c31" stroke="#76f7bc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M768 112l86-72 86 72m-151-15v99h130V97"/>
+  <path d="M829 117l21 18-21 18m31 0h22" fill="none"/>
+ </g>
+</svg>
